@@ -7979,3 +7979,8 @@ date,city,year,month,pm10_mean,pm10_max,pm25_mean,dust_max,above_who_pm10,above_
 2026-12-17,Dammam,2026,12,189.1,339.9,72.2,421.0,1,1,1,0,0,After CAMS upgrade (from 12 Nov 2024)
 2026-12-17,Dubai,2026,12,75.8,114.3,56.1,50.0,1,1,0,0,0,After CAMS upgrade (from 12 Nov 2024)
 2026-12-17,Doha,2026,12,64.4,81.3,35.4,106.0,1,1,0,0,0,After CAMS upgrade (from 12 Nov 2024)
+2026-12-18,Riyadh,2026,12,1718.4,2533.2,194.2,4268.0,1,1,1,0,0,After CAMS upgrade (from 12 Nov 2024)
+2026-12-18,Jeddah,2026,12,666.1,916.4,117.5,1415.0,1,1,1,0,0,After CAMS upgrade (from 12 Nov 2024)
+2026-12-18,Dammam,2026,12,110.5,190.5,42.5,221.0,1,1,0,0,0,After CAMS upgrade (from 12 Nov 2024)
+2026-12-18,Dubai,2026,12,105.9,190.9,42.8,221.0,1,1,0,0,0,After CAMS upgrade (from 12 Nov 2024)
+2026-12-18,Doha,2026,12,180.7,326.0,54.6,343.0,1,1,1,0,0,After CAMS upgrade (from 12 Nov 2024)
