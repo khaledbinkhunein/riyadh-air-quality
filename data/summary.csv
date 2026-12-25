@@ -1,2 +1,2 @@
 latest_date,riyadh_pm10_mean,riyadh_pm25_mean,who_pm10_limit,who_pm25_limit,pm10_times_who,pm25_times_who,year,days_in_year,days_above_who_pm10_ytd,days_above_who_pm25_ytd,dust_days_ytd,typical_pm10,comparison_days,pct_rank,verdict,perspective_text
-2026-12-23,1161.5,146.3,45.0,15.0,25.8,9.8,2026,357,357,357,356,1450.7,84,0.405,about usual,"23 Dec: about usual. Riyadh's air was dustier than 40% of December days since Nov 2024. A typical December day reads about 1,450 µg/m³; this day read 1,162."
+2026-12-24,983.1,129.9,45.0,15.0,21.8,8.7,2026,358,358,358,357,1416.7,85,0.329,cleaner than usual,"24 Dec: cleaner than usual. Riyadh's air was dustier than 33% of December days since Nov 2024. A typical December day reads about 1,420 µg/m³; this day read 983."
